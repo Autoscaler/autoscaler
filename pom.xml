@@ -952,8 +952,8 @@
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25-otel</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:abdb119e780130c5fc3c4da78a5f12de2a3acf582690f9b2fd6d628de423cfb3</digest>
+                            <tag>2.4.5</tag>
+                            <digest>sha256:0163803377fe93b9ca366b2415714f133fc8d3abe851de0c42a130ea6c7f113d</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/busybox</repository>

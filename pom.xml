@@ -559,7 +559,7 @@
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
                 <artifactId>jakarta.xml.bind-api</artifactId>
-                <version>4.0.5</version>
+                <version>4.0.6</version>
             </dependency>
             <dependency>
                 <groupId>net.bytebuddy</groupId>
@@ -609,37 +609,37 @@
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-http</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-io</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-security</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-server</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-session</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-util</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty.ee10</groupId>
                 <artifactId>jetty-ee10-servlet</artifactId>
-                <version>12.1.15</version>
+                <version>12.1.16</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.jetty.toolchain.setuid</groupId>
@@ -952,8 +952,8 @@
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25-otel</repository>
-                            <tag>2.4.5</tag>
-                            <digest>sha256:0163803377fe93b9ca366b2415714f133fc8d3abe851de0c42a130ea6c7f113d</digest>
+                            <tag>2.4.6</tag>
+                            <digest>sha256:63cb07f1dc4715a51bf3586e54feaf8e39126b803768ed96be585cb5cf0b87ee</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/busybox</repository>
